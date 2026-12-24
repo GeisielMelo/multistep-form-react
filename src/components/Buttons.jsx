@@ -4,7 +4,7 @@ const Div = styled.div`
   display: flex;
   flex-direction: row;
   justify-content: ${(props) =>
-    props.onlyRightButton ? "flex-end" : "space-between"};
+    props.$onlyRightButton ? "flex-end" : "space-between"};
   align-items: center;
   padding: 0px;
 
@@ -56,7 +56,7 @@ const Buttons = ({ onContinue, onBack, ...props }) => {
   const currentPage = props.page;
 
   return (
-    <Div onlyRightButton={currentPage === 1 || currentPage === 4}>
+    <Div $onlyRightButton={currentPage === 1 || currentPage === 4}>
       {currentPage === 1 || currentPage === 4 ? (
         <ButtonContinue onClick={onContinue}>{props.continue}</ButtonContinue>
       ) : (

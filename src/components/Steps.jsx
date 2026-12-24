@@ -1,5 +1,4 @@
 import styled from "styled-components";
-import React from "react";
 import Next from "../images/next.png";
 import Check from "../images/check.png";
 
@@ -46,7 +45,7 @@ const CircularDiv = styled.div`
   align-items: center;
   width: 28px;
   height: 28px;
-  background-color: ${(props) => props.backgroundColor};
+  background-color: ${(props) => props.$backgroundColor};
 
   border-radius: 50px;
 
@@ -108,17 +107,17 @@ const Steps = (props) => {
   return (
     <Container>
       <Step>
-        <CircularDiv backgroundColor={stepOne}>{valueOne}</CircularDiv>
+        <CircularDiv $backgroundColor={stepOne}>{valueOne}</CircularDiv>
         <StepTitle>Contato</StepTitle>
       </Step>
       <Image src={Next} alt="next" />
       <Step>
-        <CircularDiv backgroundColor={stepTwo}>{valueTwo}</CircularDiv>
+        <CircularDiv $backgroundColor={stepTwo}>{valueTwo}</CircularDiv>
         <StepTitle>Empresa</StepTitle>
       </Step>
       <Image src={Next} alt="next" />
       <Step>
-        <CircularDiv backgroundColor={stepThree}>{valueThree}</CircularDiv>
+        <CircularDiv $backgroundColor={stepThree}>{valueThree}</CircularDiv>
         <StepTitle>Projeto</StepTitle>
       </Step>
     </Container>

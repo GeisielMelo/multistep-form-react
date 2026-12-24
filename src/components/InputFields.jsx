@@ -1,4 +1,3 @@
-import React from "react";
 import styled from "styled-components";
 
 const InputFieldWrapper = styled.div`
@@ -26,8 +25,8 @@ const Input = styled.input`
   border-radius: 4px;
   font-size: 1rem;
 
-  ::-webkit-inner-spin-button,
-  ::-webkit-outer-spin-button {
+  &::-webkit-inner-spin-button,
+  &::-webkit-outer-spin-button {
     -webkit-appearance: none;
     margin: 0;
     display: none;

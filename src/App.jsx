@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Container, Divider, InputDiv } from "./components/Div";
 import Buttons from "./components/Buttons";
 import InputField from "./components/InputFields";

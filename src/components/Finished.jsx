@@ -1,5 +1,4 @@
 import styled from "styled-components"
-import React from "react"
 
 const StyledH1 = styled.h1`
     text-align: center;
