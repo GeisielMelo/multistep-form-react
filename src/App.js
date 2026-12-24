@@ -33,7 +33,7 @@ function App() {
   };
 
   const handleRedirect = () => {
-    window.open("https://geisielmelo.netlify.app", "_blank");
+    window.open("https://geisiel.com", "_blank");
   };
 
   const handleUserInput = (e) => {
