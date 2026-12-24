@@ -8,7 +8,7 @@ This project is a form with 4 steps where the user submits their data separately
 
 ## Deploy
 
-[Multi Step Form](https://magnificent-dragon-903e71.netlify.app/) hosted with [Netlify](https://www.netlify.com/).
+[Multi Step Form](https://multistep-form-react-alpha.vercel.app) hosted with [Vercel](https://vercel.com/).
 
 ### Features
 
