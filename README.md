@@ -1,31 +1,55 @@
-# Multi Step Form
+<p align="center">
+  <img alt="" src="public/icon.svg" width="56" />
+</p>
+<h1 align="center">Multi-Step Form</h1>
+<p align="center">
+  A contact form split into three short steps, so nobody faces one long page of fields.
+</p>
+<p align="center">
+  <a href="https://multistep-form-react-alpha.vercel.app"><b>Open the site</b></a> ·
+  <a href="https://geisiel.com"><b>Portfolio</b></a>
+</p>
 
-This project is a form with 4 steps where the user submits their data separately to provide a better user experience while filling out each step. The project was created with the intention of testing a different CSS styling approach called "Styled Components" and following instructions from a loyalty program designed in Figma.
+<p align="center">
+  <img alt="The second step of the form, with the company name, number of employees and a short description filled in" src="public/preview.png" width="720" />
+</p>
 
-## Preview
+## What you see
 
-![App Gif](https://github.com/GeisielMelo/form-multi-step/blob/master/src/images/form.gif?raw=true)
+The form is in Portuguese, and asks what a company needs to know before taking on a project.
 
-## Deploy
+| Step | What it asks |
+| --- | --- |
+| Contato | Name, phone and email |
+| Empresa | Company name, number of employees and what the company does |
+| Projeto | The goals of the project |
 
-[Multi Step Form](https://multistep-form-react-alpha.vercel.app) hosted with [Vercel](https://vercel.com/).
+The numbers at the top show where you are, and finished steps get a check mark. Going back keeps what you typed. After the last step, the form thanks you.
 
-### Features
+## Limits
 
-- 4 Steps: Contact, Company, Project, Complete.
-- Simple Verification: the user cannot proceed with empty fields.
+- Nothing is sent or saved. The answers are gone when you close or reload the page.
+- The form only checks that every field is filled in, so it accepts an invalid email address.
 
-### Tech
+## Tech stack
 
-- React
-- Node
-- Figma
-- Styled Components
+- [React](https://react.dev) 19
+- [styled-components](https://styled-components.com), which I wanted to try here as a different way to write CSS
+- [Figma](https://www.figma.com) for the design
 
-### Authors
+## Running it
 
-- [@GeisielMelo](https://github.com/GeisielMelo)
+You need [Node.js](https://nodejs.org).
 
-### License
+```bash
+git clone https://github.com/GeisielMelo/multistep-form-react.git
+cd multistep-form-react
+npm install
+npm run dev
+```
 
-- [MIT](https://choosealicense.com/licenses/mit/)
+The site opens at <http://localhost:5173>.
+
+## License
+
+[MIT](LICENSE)
