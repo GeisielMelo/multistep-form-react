@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Multi-Step Form</h1>
 <p align="center">
-  A contact form split into three short steps, so nobody faces one long page of fields.
+  A contact form in three short steps: your details, your company and your project.
 </p>
 <p align="center">
   <a href="https://multistep-form-react-alpha.vercel.app"><b>Open the site</b></a> ·
